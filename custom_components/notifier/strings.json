@@ -1,0 +1,129 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Universal Notifier",
+        "description": "Set up the Universal Notifier integration. You can add and manage notification providers in the next step."
+      }
+    },
+    "error": {
+      "invalid_config": "Invalid configuration",
+      "connection_failed": "Connection test failed. Please verify your settings."
+    },
+    "abort": {
+      "provider_added": "Provider added successfully",
+      "no_providers": "No providers configured yet"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Universal Notifier Settings",
+        "description": "Manage notification providers and default settings",
+        "menu_options": {
+          "manage_providers": "Add/Edit/Remove Providers",
+          "set_default_provider": "Set Default Provider"
+        }
+      },
+      "manage_providers": {
+        "title": "Manage Notification Providers",
+        "description": "Add, edit, or remove notification providers",
+        "menu_options": {
+          "add_provider": "Add New Provider",
+          "edit_provider": "Edit Existing Provider",
+          "remove_provider": "Remove Provider"
+        }
+      },
+      "add_provider": {
+        "title": "Add Notification Provider",
+        "description": "Choose a notification provider type to add",
+        "data": {
+          "type": "Provider Type"
+        }
+      },
+      "edit_provider": {
+        "title": "Edit Notification Provider",
+        "description": "Select a provider to edit",
+        "data": {
+          "provider_to_edit": "Provider to Edit"
+        }
+      },
+      "remove_provider": {
+        "title": "Remove Notification Provider",
+        "description": "Select a provider to remove",
+        "data": {
+          "provider_to_remove": "Provider to Remove"
+        }
+      },
+      "set_default_provider": {
+        "title": "Set Default Provider",
+        "description": "Select which provider should be used when 'default' is specified",
+        "data": {
+          "default_provider": "Default Provider"
+        }
+      },
+      "mattermost": {
+        "title": "Mattermost Configuration",
+        "description": "Configure Mattermost webhook notification provider",
+        "data": {
+          "name": "Provider Name",
+          "webhook_url": "Webhook URL",
+          "username": "Username (Optional)",
+          "icon_url": "Icon URL (Optional)"
+        }
+      },
+      "matrix": {
+        "title": "Matrix Configuration",
+        "description": "Configure Matrix protocol notification provider",
+        "data": {
+          "name": "Provider Name",
+          "homeserver": "Homeserver URL",
+          "user_id": "User ID",
+          "password": "Password",
+          "room_id": "Room ID"
+        }
+      },
+      "hass": {
+        "title": "Home Assistant Notify Configuration",
+        "description": "Configure Home Assistant built-in notify service provider",
+        "data": {
+          "name": "Provider Name"
+        }
+      }
+    },
+    "error": {
+      "invalid_config": "Invalid configuration",
+      "connection_failed": "Connection test failed. Please verify your settings."
+    },
+    "abort": {
+      "provider_added": "Provider has been added/updated successfully",
+      "provider_removed": "Provider has been removed successfully",
+      "default_provider_set": "Default provider has been set successfully",
+      "no_providers": "No providers configured. Please add a provider first."
+    }
+  },
+  "services": {
+    "send_message": {
+      "name": "Send Message",
+      "description": "Send a notification message through a specified provider",
+      "fields": {
+        "provider": {
+          "name": "Provider",
+          "description": "Name of the notification provider to use. Use 'default' to use the configured default provider"
+        },
+        "title": {
+          "name": "Title",
+          "description": "Optional message title"
+        },
+        "message": {
+          "name": "Message",
+          "description": "Message content to send"
+        },
+        "data": {
+          "name": "Data",
+          "description": "Optional additional data"
+        }
+      }
+    }
+  }
+}

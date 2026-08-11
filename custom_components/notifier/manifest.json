@@ -1,0 +1,13 @@
+{
+  "manifest_version": 1,
+  "domain": "notifier",
+  "name": "Universal Notifier",
+  "codeowners": ["@ralexay"],
+  "config_flow": true,
+  "documentation": "https://github.com/ralexay/hass-notifier",
+  "requirements": [
+    "matrix-client.py>=0.4.0",
+    "aiohttp>=3.8.0"
+  ],
+  "version": "0.1.0"
+}
