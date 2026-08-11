@@ -5,7 +5,7 @@ from typing import Any, Dict, Optional
 from homeassistant.core import HomeAssistant
 from homeassistant.services import async_call
 
-from ..errors import NotifierConfigError, NotifierMessageError
+from ..errors import NotifierMessageError
 from .base import BaseNotificationProvider
 
 

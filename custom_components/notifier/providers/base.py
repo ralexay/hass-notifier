@@ -3,7 +3,6 @@
 from abc import ABC, abstractmethod
 from typing import Any, Dict, Optional
 
-from ..errors import NotifierConfigError
 
 
 class BaseNotificationProvider(ABC):

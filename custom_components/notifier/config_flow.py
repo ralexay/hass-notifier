@@ -4,7 +4,6 @@ from typing import Any, Dict, Optional
 
 import voluptuous as vol
 from homeassistant import config_entries
-from homeassistant.core import HomeAssistant
 from homeassistant.data_entry_flow import FlowResult
 
 from .const import (
@@ -17,16 +16,16 @@ from .const import (
     CONF_PROVIDERS,
     CONF_ROOM_ID,
     CONF_USER_ID,
-    CONF_WEBHOOK_URL,
     CONF_USERNAME,
+    CONF_WEBHOOK_URL,
     DOMAIN,
-    PROVIDER_TYPES,
     PROVIDER_TYPE_HASS,
     PROVIDER_TYPE_MATRIX,
     PROVIDER_TYPE_MATTERMOST,
+    PROVIDER_TYPES,
 )
 from .errors import NotifierConfigError
-from .providers import HassProvider, MatrixProvider, MattermostProvider
+from .providers import MatrixProvider, MattermostProvider
 
 
 class NotifierConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
@@ -479,5 +478,6 @@ class NotifierOptionsFlow(config_entries.OptionsFlow):
 
 
 import logging
+
 _LOGGER = logging.getLogger(__name__)
 

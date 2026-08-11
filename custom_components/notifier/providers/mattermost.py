@@ -12,7 +12,6 @@ from ..const import (
     MATTERMOST_TIMEOUT,
 )
 from ..errors import (
-    NotifierAuthenticationError,
     NotifierConfigError,
     NotifierConnectionError,
     NotifierMessageError,

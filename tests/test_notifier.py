@@ -1,10 +1,11 @@
 """Tests for the Universal Notifier integration."""
 
-import pytest
 from unittest.mock import AsyncMock, MagicMock, patch
+
+import pytest
 from homeassistant.core import HomeAssistant
 
-from custom_components.notifier import async_setup_entry, _resolve_default_provider
+from custom_components.notifier import _resolve_default_provider, async_setup_entry
 from custom_components.notifier.const import (
     CONF_DEFAULT_PROVIDER,
     CONF_PROVIDER_NAME,
@@ -15,8 +16,7 @@ from custom_components.notifier.const import (
     PROVIDER_TYPE_MATTERMOST,
 )
 from custom_components.notifier.errors import NotifierConfigError
-from custom_components.notifier.providers import MattermostProvider, MatrixProvider
-
+from custom_components.notifier.providers import MatrixProvider, MattermostProvider
 
 # Test data
 MATTERMOST_CONFIG = {

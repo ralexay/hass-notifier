@@ -4,11 +4,9 @@ import logging
 from typing import Any, Dict, Optional
 
 from homeassistant.config_entries import ConfigEntry
-from homeassistant.const import CONF_TYPE
-from homeassistant.core import HomeAssistant, ServiceCall, callback
+from homeassistant.core import HomeAssistant, ServiceCall
 from homeassistant.exceptions import HomeAssistantError
 
-from .config_flow import NotifierConfigFlow, NotifierOptionsFlow
 from .const import (
     ATTR_DATA,
     ATTR_MESSAGE,
