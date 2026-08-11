@@ -9,5 +9,6 @@
     "matrix-client.py>=0.4.0",
     "aiohttp>=3.8.0"
   ],
-  "version": "0.1.0"
+  "version": "0.1.0",
+  "issue_tracker": "https://github.com/ralexay/hass-notifier/issues"
 }
