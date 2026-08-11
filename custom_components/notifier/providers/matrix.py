@@ -144,7 +144,7 @@ class MatrixProvider(BaseNotificationProvider):
         except ImportError as err:
             raise NotifierConnectionError(
                 "matrix-client library not installed. "
-                "Install with: pip install matrix-client.py"
+                "Install with: pip install matrix-client"
             ) from err
         except NotifierAuthenticationError:
             raise
